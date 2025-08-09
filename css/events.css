@@ -1,0 +1,91 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --gradientstartcolor: #1e1e1e;
+    --textcolor: #e5e5e5;
+    --headingfont: "Montserrat", sans-serif;
+    --headingfontsize: 40px;
+    --buttoncolor: #00bcd4;
+    --textfont: "Open Sans", sans-serif;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 50px 100px;
+}
+
+.section-heading {
+    font-family: var(--headingfont);
+    font-size: var(--headingfontsize);
+    letter-spacing: 4px;
+}
+
+.event-container {
+    display: flex;
+    gap: 25px;
+    padding: 45px;
+    border-radius: 30px;
+    transition: box-shadow 0.3s ease;
+    transition: transform 0.3s ease;
+}
+
+.event-container:hover {
+    transform: scale(1.05);
+}
+
+.event-heading {
+    font-size: 35px;
+    font-family: "Poppins", sans-serif;
+    width: 400px;
+    text-align: center;
+    margin: auto;
+}
+
+.event-description {
+    font-size: 20px;
+    font-family: var(--textfont);
+}
+
+.track-container {
+    background: linear-gradient(45deg, var(--gradientstartcolor), #1b6876);
+}
+
+.track-container:hover {
+    box-shadow: 0 0 10px #22ccbf, 0 0 20px #0ae2e4;
+}
+
+#track-heading {
+    color: #00bcd4;
+}
+
+.relay-container {
+    background: linear-gradient(45deg, var(--gradientstartcolor), #797e0d);
+}
+
+.relay-container:hover {
+    box-shadow: 0 0 10px #d4be0a, 0 0 20px #c4cf07;
+}
+
+#relay-heading {
+    color: #dfdf18;
+}
+
+#field-heading {
+    color: magenta;
+}
+
+.field-container {
+    background: linear-gradient(45deg, var(--gradientstartcolor), #7d0a82);
+}
+
+.field-container:hover {
+    box-shadow: 0 0 10px #89129f, 0 0 20px #ff007a;
+}
+

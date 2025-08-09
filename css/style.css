@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --gradientstartcolor: #1e1e1e;
+    --textcolor: #e5e5e5;
+    --headingfont: "Montserrat", sans-serif;
+    --headingfontsize: 40px;
+    --headingcolor: #00bcd4;
+    --textfont: "Open Sans", sans-serif;
+}
+
+.section {
+    padding: 70px 125px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.section-heading {
+    font-family: var(--headingfont);
+    font-size: var(--headingfontsize);
+    color: var(--headingcolor);
+    letter-spacing: 4px;
+}
+
+.section-text {
+    font-size: 20px;
+    font-family: var(--textfont);
+    color: var(--textcolor);
+}
+
+#events-section {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+#events-section > h2 {
+    padding: 0px;
+}
+
+.event-heading {
+    grid-column: 1/-1;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-size: 35px;
+    padding: 35px 0px;
+}
+
+.event-container {
+    display: grid;
+    border-radius: 30px;
+    justify-items: center;
+    align-items: center;
+    height: 450px;
+    width: 80vw;
+}
+
+.event-card {
+    font-size: 25px;
+    font-family: "Roboto Slab", serif;
+    height: 250px;
+    width: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+.event-card:hover {
+    transform: scale(1.05);
+}
+
+#track-container {
+    grid-template-rows: 1fr 3fr;
+    grid-template-columns: repeat(4, 1fr);
+    background: linear-gradient(135deg, var(--gradientstartcolor), #1296a6);
+    border: 4px solid #00ffc9;
+}
+
+.track-card {
+    background-color: #14a7b8;
+}
+
+.track-card:hover {
+    background-color: mediumturquoise;
+}
+
+#relay-container {
+    grid-template-rows: 1fr 3fr;
+    grid-template-columns: repeat(2, 1fr);
+    background: linear-gradient(135deg, var(--gradientstartcolor), #909215);
+    border: 4px solid #caca1d;
+}
+
+.relay-card {
+    background-color: #939624;
+}
+
+.relay-card:hover {
+    background-color: #bbbb3d;
+}
+
+#field-container {
+    grid-template-rows: 1fr 3fr 3fr;
+    grid-template-columns: repeat(3, 1fr);
+    background: linear-gradient(135deg, var(--gradientstartcolor), #80147c);
+    border: 4px solid #c40dd2;
+    height: 750px;
+    gap: 10px;
+}
+
+.field-card {
+    background-color: #820f98;
+}
+
+.field-card:hover {
+    background-color: #c019c3;
+}
+
