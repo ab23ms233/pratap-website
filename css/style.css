@@ -124,22 +124,44 @@
     background-color: #c019c3;
 }
 
-.college-logo-container {
+#participants {
+    padding-bottom: 15px;
+}
+
+.participants-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 50px;
 }
 
-.college-logo {
+.college-container {
     display: flex;
     flex-direction: column;
     gap: 10px;
     align-items: center;
+    transition: transform 0.3s ease;
 }
 
-.college-logo img {
+.college-container:hover {
+    transform: scale(1.05);
+}
+
+.college-logo-container {
     width: 200px;
+    height: 200px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     border-radius: 20px;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.college-logo-container img {
+    max-width: 180px;
+    max-height: 180px;
+    height: auto;
+    width: auto;
 }
 
 .college {
