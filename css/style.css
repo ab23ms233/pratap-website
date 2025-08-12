@@ -124,3 +124,28 @@
     background-color: #c019c3;
 }
 
+.college-logo-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+}
+
+.college-logo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.college-logo img {
+    width: 200px;
+    border-radius: 20px;
+}
+
+.college {
+    text-align: center;
+    font-size: 18px;
+    font-family: var(--textfont);
+    color: var(--textcolor);
+}
+

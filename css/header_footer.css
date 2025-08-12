@@ -25,7 +25,13 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 15px 30px;
+    padding: 0px 30px;
+    padding-top: 15px;
+    margin-bottom: 15px;
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+    background-color: var(--backgroundcolor);
 }
 
 /* Logo */
@@ -36,11 +42,11 @@ body {
 
 /* NAVBAR */
 
-/* Navbar-Links */
 .navbar {
     padding: 15px 30px;
 }
 
+/* Navbar-Links */
 .nav-links {
     list-style: none;
     font-family: var(--navbarfont);
@@ -101,23 +107,43 @@ body {
     color: var(--textcolor);
 }
 
-#iiserk-logo img {
-    width: 150px;
-}
 
-.host-container {
+/* Hosted-By */
+.hosted-by-container {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 30px;
 }
 
-.iiserk-details {
+.hosts-container {
+    display: flex;
+    gap: 10px;
+}
+
+.host {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.host-logo {
+    height: 150px;
+}
+
+.host-text {
     width: 200px;
     font-size: 16px;
     text-align: center;
 }
 
+#acik-text {
+    margin-left: 15px;
+}
+
+
+/* Quick Links */
 #quick-links-heading {
     padding-bottom: 25px;
 }
@@ -151,6 +177,8 @@ body {
     width: 100%;
 }
 
+
+/* Contact */
 .contact-follow {
     display: flex;
     flex-direction: column;
@@ -181,6 +209,8 @@ body {
     width: 25px;
 }
 
+
+/* Follow */
 .follow-container {
     display: flex;
     gap: 50px;

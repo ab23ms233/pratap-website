@@ -11,6 +11,7 @@
     --headingfontsize: 40px;
     --headingcolor: #00bcd4;
     --textfont: "Open Sans", sans-serif;
+    --tablefont: "Roboto Slab", serif;
 }
 
 .section {
@@ -42,12 +43,20 @@
     font-size: 20px;
 }
 
-.table, th, td {
+table, th, td {
     border: 1px solid white;
     border-collapse: collapse;
     padding: 20px;
     text-align: center;
-    font-family: var(--textfont);
+    font-family: var(--tablefont);
     font-size: 20px;
+}
+
+th {
+    color: #ffde59;
+}
+
+.name {
+    width: 250px;
 }
 

@@ -9,14 +9,19 @@
     --textcolor: #e5e5e5;
     --headingfont: "Montserrat", sans-serif;
     --headingfontsize: 40px;
+    --headingcolor: #00bcd4;
     --buttoncolor: #00bcd4;
     --textfont: "Open Sans", sans-serif;
+    --tablefont: "Roboto Slab", serif;
 }
 
 .section {
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+
+.event-section {
     gap: 40px;
     padding: 50px 100px;
 }
@@ -24,6 +29,7 @@
 .section-heading {
     font-family: var(--headingfont);
     font-size: var(--headingfontsize);
+    color: var(--headingcolor);
     letter-spacing: 4px;
 }
 
@@ -62,7 +68,7 @@
 }
 
 #track-heading {
-    color: #00bcd4;
+    color: #09d6f0;
 }
 
 .relay-container {
@@ -88,4 +94,45 @@
 .field-container:hover {
     box-shadow: 0 0 10px #89129f, 0 0 20px #ff007a;
 }
+
+.event-info-section {
+    padding: 70px 125px;
+    gap: 50px;
+}
+
+.points-tables {
+    display: flex;
+    gap: 250px;
+}
+
+caption {
+    padding-bottom: 20px;
+}
+
+table, th, td {
+    border: 1px solid white;
+    border-collapse: collapse;
+    padding: 20px;
+    text-align: center;
+    font-family: var(--tablefont);
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+th {
+    color: #ffde59;
+}
+
+.points-table td, th {
+    width: 150px;
+}
+
+.prize {
+    width: 400px;
+}
+
+.designation, .award {
+    width: 280px;
+}
+
 

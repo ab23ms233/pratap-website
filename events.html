@@ -4,13 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Events | PRATAP</title>
+    <title>Events & Prizes | PRATAP</title>
 
     <!-- Events Page Specific Styles -->
-    <link rel="stylesheet" href="events.css">
+    <link rel="stylesheet" href="css/events.css">
 
     <!-- Header and Footer Styles -->
-    <link rel="stylesheet" href="header_footer.css">
+    <link rel="stylesheet" href="css/header_footer.css">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,13 +23,13 @@
 <body>
     <header id="header">
         <div id="logo">
-            <img src="Logo/Pratap_remove_bg.png" alt="Pratap Logo">
+            <img src="Images/Logo/Pratap_Website_Logo.png" alt="Pratap Logo">
         </div>
 
         <nav class="navbar">
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="events.html">Events</a></li>
+                <li><a href="events.html">Events & Prizes</a></li>
                 <li><a href="#home">Schedule</a></li>
                 <li><a href="#home">Participants</a></li>
                 <li><a href="contact.html">Contact Us</a></li>
@@ -41,7 +41,7 @@
 
     <main>
 
-        <section class="section" id="track">
+        <section class="section event-section" id="track">
             <h2 class="section-heading" id="track-heading">TRACK</h2>
 
             <div class="event-container track-container">
@@ -77,7 +77,7 @@
             </div>
         </section>
 
-        <section class="section" id="relay">
+        <section class="section event-section" id="relay">
             <h2 class="section-heading" id="relay-heading">RELAY</h2>
 
             <div class="event-container relay-container">
@@ -97,7 +97,7 @@
             </div>
         </section>
 
-        <section class="section" id="field">
+        <section class="section event-section" id="field">
             <h2 class="section-heading" id="field-heading">FIELD</h2>
 
             <div class="event-container field-container">
@@ -141,19 +141,164 @@
             </div>
         </section>
 
+        <section class="section event-info-section" id="points-distribution">
+            <h2 class="section-heading">POINTS DISTRIBUTION</h2>
+
+            <div class="points-tables">
+                <table class="points-table">
+                    <caption>Individual Events <br>(Track & Relay)</caption>
+                    <thead>
+                        <th>Rank</th>
+                        <th>Points</th>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>1<sup>st</sup></td>
+                            <td>100</td>
+                        </tr>
+                        <tr>
+                            <td>2<sup>nd</sup></td>
+                            <td>80</td>
+                        </tr>
+                        <tr>
+                            <td>3<sup>rd</sup></td>
+                            <td>60</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <table class="points-table">
+                    <caption>Team Events<br>(Relays)</caption>
+                    <thead>
+                        <th>Rank</th>
+                        <th>Points</th>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>1<sup>st</sup></td>
+                            <td>300</td>
+                        </tr>
+                        <tr>
+                            <td>2<sup>nd</sup></td>
+                            <td>240</td>
+                        </tr>
+                        <tr>
+                            <td>3<sup>rd</sup></td>
+                            <td>180</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+            </div>
+        </section>
+
+        <section class="section event-info-section">
+            <h2 class="section-heading">PRIZE POOL</h2>
+
+            <table>
+                <thead>
+                    <th>Event Type</th>
+                    <th>Rank</th>
+                    <th>Prizes</th>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td rowspan="3">INDIVIDUAL <br>(Track & Field)</td>
+                        <td>1<sup>st</sup></td>
+                        <td class="prize">&#8377;1000 + Gold Medal + Certificate</td>
+                    </tr>
+                    <tr>
+                        <td>2<sup>nd</sup></td>
+                        <td class="prize">&#8377;800 + Silver Medal + Certificate</td>
+                    </tr>
+                    <tr>
+                        <td>3<sup>rd</sup></td>
+                        <td class="prize">&#8377;600 + Bronze Medal + Certificate</td>
+                    </tr>
+
+                    <tr>
+                        <td rowspan="3">TEAM <br>(Relays)</td>
+                        <td>1<sup>st</sup></td>
+                        <td class="prize">&#8377;2000 + Gold Medal + Certificate</td>
+                    </tr>
+                    <tr>
+                        <td>2<sup>nd</sup></td>
+                        <td class="prize">&#8377;1500 + Silver Medal + Certificate</td>
+                    </tr>
+                    <tr>
+                        <td>3<sup>rd</sup></td>
+                        <td class="prize">&#8377;1000 + Bronze Medal + Certificate</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="section event-info-section">
+            <h2 class="section-heading">AWARDS</h2>
+
+            <table>
+                <thead>
+                    <th class="designation">Designation</th>
+                    <th>Award</th>
+                    <th>Winner</th>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td class="designation">Overall Champion</td>
+                        <td class="award">Trophy</td>
+                        <td>College</td>
+                    </tr>
+                    <tr>
+                        <td class="designation">Men's Champion</td>
+                        <td class="award">Trophy</td>
+                        <td>College</td>
+                    </tr>
+                    <tr>
+                        <td class="designation">Women's Champion</td>
+                        <td class="award">Trophy</td>
+                        <td>College</td>
+                    </tr>
+                    <tr>
+                        <td class="designation">Best Athlete (Men's)</td>
+                        <td class="award">Trophy + Certificate</td>
+                        <td>Individual</td>
+                    </tr>
+                    <tr>
+                        <td class="designation">Best Athlete (Women's)</td>
+                        <td class="award">Trophy + Certificate</td>
+                        <td>Individual</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
     </main>
 
     <footer class="footer">
 
-        <div class="host-container">
+        <div class="hosted-by-container">
             <h3 class="footer-heading" id="hosted-by">Hosted By</h3>
-            <div id="iiserk-logo">
-                <img src="Logo/IISERK_Logo_Inverted_Text_Dot.png" alt="IISERK Logo">
-            </div>
-            <div class="iiserk-details">
-                Indian Institute of Science Education and Research, Kolkata <br>
-                Campus Road, Mohanpur <br>
-                Nadia - 741246
+
+            <div class="hosts-container">
+                <div class="host" id="iiserk">
+                    <img src="Images/Logo/IISERK_Logo_Inverted_Text_Dot.png" alt="IISERK Logo" class="host-logo">
+                    <p class="host-text" id="iiserk-text">
+                        Indian Institute of Science Education and Research, Kolkata <br>
+                        Campus Road, Mohanpur <br>
+                        Nadia - 741246
+                    </p>
+                </div>
+
+                <div class="host" id="acik">
+                    <img src="Images/Logo/ACIK_Website_Logo.png" alt="ACIK Logo" class="host-logo">
+                    <p class="host-text" id="acik-text">
+                        Athletics Club of IISER Kolkata
+                    </p>
+                </div>
             </div>
         </div>
 
@@ -178,14 +323,14 @@
                 <ul class="contacts">
                     <li class="contact-info">
                         <span class="contact-icon">
-                            <img src="Icons/email.png" alt="Email Icon">
+                            <img src="Images/Icons/email.png" alt="Email Icon">
                         </span>
                         <span>athletics.activity@iiserkol.ac.in</span>
                     </li>
 
                     <li class="contact-info">
                         <span class="contact-icon">
-                            <img src="Icons/call.png" alt="Call Icon">
+                            <img src="Images/Icons/call.png" alt="Call Icon">
                         </span>
                         <span>+91 72970 21124</span>
                     </li>
@@ -195,7 +340,8 @@
             <div class="follow-container">
                 <h3 class="footer-heading" id="follow-us">Follow Us On</h3>
                 <span class="follow-icon">
-                    <a href="https://www.instagram.com/athletics.iiserk/?hl=en" target="_blank" rel="noopener noreferrer"><img src="Icons/instagram.png" alt="Instagram Icon"></a>
+                    <a href="https://www.instagram.com/athletics.iiserk/?hl=en" target="_blank"
+                        rel="noopener noreferrer"><img src="Images/Icons/instagram.png" alt="Instagram Icon"></a>
                 </span>
             </div>
         </div>
